@@ -1,0 +1,11 @@
+# Bikramjeet Singh Dhillon (ਬਿਕਰਮਜੀਤ ਸਿੰਘ ਢਿੱਲੋਂ)
+
+> Official website of an independent election candidate from Tarn Taran, Punjab, India. Main language: Punjabi.
+
+## Goals
+Good government schools; clinics and affordable medicines; youth jobs and skills; clean water, drainage and streets; public accounts of development funds; safety for women, children and elders.
+
+## Pages
+- [Home](https://bikramjeetsinghdhillon.vercel.app/): about, goals, FAQ
+- [Join and contact](https://bikramjeetsinghdhillon.vercel.app/#join): volunteer and appointment forms (sent through WhatsApp)
+- [Privacy](https://bikramjeetsinghdhillon.vercel.app/privacy.html)
